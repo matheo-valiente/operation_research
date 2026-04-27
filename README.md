@@ -71,24 +71,3 @@ The program includes a robust study of **worst-case complexity**. It generates r
 python complexity_study.py
 ```
 The script outputs scatter plots and an **upper envelope** to identify the complexity class (e.g., $O(n^2)$).
-
----
-
-## 📊 Complexity Classes Evaluated
-The project identifies the growth rate of algorithms according to the following classes:
-* **Logarithmic**: $O(\log n)$
-* **Linear**: $O(n)$
-* **Quasi-linear**: $O(n \log n)$
-* **Quadratic**: $O(n^2)$
-* **Polynomial**: $O(n^k)$
-* **Exponential**: $O(k^n)$
-
----
-
-## 📬 Submission and Presentation
-* **Deadline**: Saturday, May 2.
-* **Deliverables**: Code, 12 traces, 12 input files, and a 4-page complexity report.
-* **Oral Defense**: A 10-minute presentation using **pseudo-code only** (no raw code permitted on slides).
-
----
-*Operations Research Teaching Team - Efrei Paris*
