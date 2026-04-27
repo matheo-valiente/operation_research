@@ -10,7 +10,7 @@ def main():
             break
         
         num = input("Numéro du problème (1-12) : ")
-        file_path = f"probleme_{num}.txt"
+        file_path = f"data/probleme_{num}.txt"
         
         n, m, costs, provisions, orders = read_data(file_path)
         display_costs(n, m, costs, provisions, orders)

@@ -6,7 +6,7 @@ from stepping_stone import stepping_stone_method
 def generate_execution_traces(group_number, team_number):
    
     for problem_id in range(1, 13):
-        file_path = f"probleme_{problem_id}.txt"
+        file_path = f"data/probleme_{num}.txt"
         
         n, m, costs, provisions, orders = read_data(file_path)
         
