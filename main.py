@@ -5,17 +5,17 @@ from stepping_stone import stepping_stone_method
 
 def main():
     while True:
-        choix = input("Tester un problème ? (o/n) : ")
-        if choix.lower() != 'o': 
+        choix = input("Test a problem ? (y/n) : ")
+        if choix.lower() != 'y': 
             break
         
-        num = input("Numéro du problème (1-12) : ")
+        num = input("Problem number (1-12) : ")
         file_path = f"data/probleme_{num}.txt"
         
         n, m, costs, provisions, orders = read_data(file_path)
         display_costs(n, m, costs, provisions, orders)
         
-        algo = input("Algorithme (nw/bh) : ").lower()
+        algo = input("Algorithm (nw/bh) : ").lower()
         if algo == 'nw':
             proposal = north_west(n, m, provisions, orders)
         elif algo == 'bh':
