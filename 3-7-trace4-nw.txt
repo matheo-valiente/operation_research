@@ -1,0 +1,91 @@
+--- Execution Trace: Problem 4 | Algorithm: NW ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    100      500      600      
+P2    0        500      500      
+Ord   100      1000     
+
+
+
+--- STEPPING-STONE ITERATION 1 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    100      500      600      
+P2    0        500      500      
+Ord   100      1000     
+
+
+Current Total Cost: 18500
+--- POTENTIALS ---
+Potential P1 : 0
+Potential P2 : 29
+Potential C1 : 30
+Potential C2 : 1
+
+
+--- POTENTIAL COSTS ---
+      C1        C2        
+P1    30       1        
+P2    59       30       
+
+
+Best improving edge detected: P2-C1 (Gain: -58)
+--- MARGINAL COSTS ---
+      C1        C2        
+P1    -        -        
+P2    -58      -        
+
+
+Adding edge P2-C1 to the proposal.
+
+--- STEPPING-STONE ITERATION 2 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    100      500      600      
+P2    epsilon  500      500      
+Ord   100      1000     
+
+
+Current Total Cost: 18500
+Cycle detected: P1 -> C1 -> P2 -> C2 -> P1
+Maximization: delta = 100
+Deleted edge: P1-C1
+
+--- STEPPING-STONE ITERATION 2 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    0        600      600      
+P2    100      400      500      
+Ord   100      1000     
+
+
+Current Total Cost: 12700
+--- POTENTIALS ---
+Potential P1 : 0
+Potential P2 : 29
+Potential C1 : -28
+Potential C2 : 1
+
+
+--- POTENTIAL COSTS ---
+      C1        C2        
+P1    -28      1        
+P2    1        30       
+
+
+--- MARGINAL COSTS ---
+      C1        C2        
+P1    58       -        
+P2    -        -        
+
+
+
+--- OPTIMAL SOLUTION REACHED ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    0        600      600      
+P2    100      400      500      
+Ord   100      1000     
+
+
+Minimal Transportation Cost: 12700

@@ -1,0 +1,49 @@
+--- Execution Trace: Problem 2 | Algorithm: NW ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    100      0        100      
+P2    0        100      100      
+Ord   100      100      
+
+
+
+--- STEPPING-STONE ITERATION 1 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    100      0        100      
+P2    0        100      100      
+Ord   100      100      
+
+
+Current Total Cost: 2000
+Graph not connected. Sub-graphs: [['C1', 'P1'], ['P2', 'C2']]
+Added epsilon to P1-C2 to connect graph.
+--- POTENTIALS ---
+Potential P1 : 0
+Potential P2 : -10
+Potential C1 : 10
+Potential C2 : 20
+
+
+--- POTENTIAL COSTS ---
+      C1        C2        
+P1    10       20       
+P2    0        10       
+
+
+--- MARGINAL COSTS ---
+      C1        C2        
+P1    -        -        
+P2    30       -        
+
+
+
+--- OPTIMAL SOLUTION REACHED ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    100      epsilon  100      
+P2    0        100      100      
+Ord   100      100      
+
+
+Minimal Transportation Cost: 2000

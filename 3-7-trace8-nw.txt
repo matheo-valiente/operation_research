@@ -1,0 +1,185 @@
+--- Execution Trace: Problem 8 | Algorithm: NW ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    100      0        100      
+P2    200      0        200      
+P3    0        100      100      
+P4    0        200      200      
+P5    0        200      200      
+Ord   300      500      
+
+
+
+--- STEPPING-STONE ITERATION 1 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    100      0        100      
+P2    200      0        200      
+P3    0        100      100      
+P4    0        200      200      
+P5    0        200      200      
+Ord   300      500      
+
+
+Current Total Cost: 21600
+Graph not connected. Sub-graphs: [['C1', 'P2', 'P1'], ['P5', 'P3', 'C2', 'P4']]
+Added epsilon to P5-C1 to connect graph.
+--- POTENTIALS ---
+Potential P1 : 0
+Potential P2 : -40
+Potential P3 : -6
+Potential P4 : -1
+Potential P5 : -38
+Potential C1 : 50
+Potential C2 : 46
+
+
+--- POTENTIAL COSTS ---
+      C1        C2        
+P1    50       46       
+P2    10       6        
+P3    44       40       
+P4    49       45       
+P5    12       8        
+
+
+Best improving edge detected: P1-C2 (Gain: -26)
+--- MARGINAL COSTS ---
+      C1        C2        
+P1    -        -26      
+P2    -        44       
+P3    11       -        
+P4    -14      -        
+P5    -        -        
+
+
+Adding edge P1-C2 to the proposal.
+
+--- STEPPING-STONE ITERATION 2 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    100      epsilon  100      
+P2    200      0        200      
+P3    0        100      100      
+P4    0        200      200      
+P5    epsilon  200      200      
+Ord   300      500      
+
+
+Current Total Cost: 21600
+Cycle detected: P1 -> C1 -> P5 -> C2 -> P1
+Maximization: delta = 100
+Deleted edge: P1-C1
+
+--- STEPPING-STONE ITERATION 2 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    0        100      100      
+P2    200      0        200      
+P3    0        100      100      
+P4    0        200      200      
+P5    100      100      200      
+Ord   300      500      
+
+
+Current Total Cost: 19000
+--- POTENTIALS ---
+Potential P1 : 0
+Potential P2 : -14
+Potential P3 : 20
+Potential P4 : 25
+Potential P5 : -12
+Potential C1 : 24
+Potential C2 : 20
+
+
+--- POTENTIAL COSTS ---
+      C1        C2        
+P1    24       20       
+P2    10       6        
+P3    44       40       
+P4    49       45       
+P5    12       8        
+
+
+Best improving edge detected: P4-C1 (Gain: -14)
+--- MARGINAL COSTS ---
+      C1        C2        
+P1    26       -        
+P2    -        44       
+P3    11       -        
+P4    -14      -        
+P5    -        -        
+
+
+Adding edge P4-C1 to the proposal.
+
+--- STEPPING-STONE ITERATION 3 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    0        100      100      
+P2    200      0        200      
+P3    0        100      100      
+P4    epsilon  200      200      
+P5    100      100      200      
+Ord   300      500      
+
+
+Current Total Cost: 19000
+Cycle detected: C2 -> P4 -> C1 -> P5 -> C2
+Maximization: delta = 100
+Deleted edge: P5-C1
+
+--- STEPPING-STONE ITERATION 3 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    0        100      100      
+P2    200      0        200      
+P3    0        100      100      
+P4    100      100      200      
+P5    0        200      200      
+Ord   300      500      
+
+
+Current Total Cost: 17600
+--- POTENTIALS ---
+Potential P1 : 0
+Potential P2 : 0
+Potential P3 : 20
+Potential P4 : 25
+Potential P5 : -12
+Potential C1 : 10
+Potential C2 : 20
+
+
+--- POTENTIAL COSTS ---
+      C1        C2        
+P1    10       20       
+P2    10       20       
+P3    30       40       
+P4    35       45       
+P5    -2       8        
+
+
+--- MARGINAL COSTS ---
+      C1        C2        
+P1    40       -        
+P2    -        30       
+P3    25       -        
+P4    -        -        
+P5    14       -        
+
+
+
+--- OPTIMAL SOLUTION REACHED ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    0        100      100      
+P2    200      0        200      
+P3    0        100      100      
+P4    100      100      200      
+P5    0        200      200      
+Ord   300      500      
+
+
+Minimal Transportation Cost: 17600

@@ -1,0 +1,74 @@
+--- Execution Trace: Problem 7 | Algorithm: BH ---
+Row penalties: {0: 30, 1: 40, 2: 10, 3: 10}
+Column penalties: {0: 35, 1: 15}
+Max penalty in row P2. Choice of edge (2, 1)
+Row penalties: {0: 30, 2: 10, 3: 10}
+Column penalties: {0: 5, 1: 15}
+Max penalty in row P1. Choice of edge (1, 2)
+Row penalties: {2: 10, 3: 10}
+Column penalties: {0: 5, 1: 5}
+Max penalty in row P3. Choice of edge (3, 2)
+Row penalties: {3: 10}
+Column penalties: {0: 45, 1: 35}
+Max penalty in column C1. Choice of edge (4, 1)
+Row penalties: {3: 35}
+Column penalties: {1: 35}
+Max penalty in row P4. Choice of edge (4, 2)
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    0        100      100      
+P2    200      0        200      
+P3    0        100      100      
+P4    100      100      200      
+Ord   300      300      
+
+
+
+--- STEPPING-STONE ITERATION 1 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    0        100      100      
+P2    200      0        200      
+P3    0        100      100      
+P4    100      100      200      
+Ord   300      300      
+
+
+Current Total Cost: 16000
+--- POTENTIALS ---
+Potential P1 : 0
+Potential P2 : -20
+Potential P3 : 20
+Potential P4 : 15
+Potential C1 : 30
+Potential C2 : 20
+
+
+--- POTENTIAL COSTS ---
+      C1        C2        
+P1    30       20       
+P2    10       0        
+P3    50       40       
+P4    45       35       
+
+
+--- MARGINAL COSTS ---
+      C1        C2        
+P1    20       -        
+P2    -        50       
+P3    0        -        
+P4    -        -        
+
+
+
+--- OPTIMAL SOLUTION REACHED ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    0        100      100      
+P2    200      0        200      
+P3    0        100      100      
+P4    100      100      200      
+Ord   300      300      
+
+
+Minimal Transportation Cost: 16000

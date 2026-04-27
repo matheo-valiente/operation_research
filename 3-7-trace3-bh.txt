@@ -1,0 +1,56 @@
+--- Execution Trace: Problem 3 | Algorithm: BH ---
+Row penalties: {0: 10, 1: 40}
+Column penalties: {0: 20, 1: 30}
+Max penalty in row P2. Choice of edge (2, 1)
+Row penalties: {0: 20, 1: 50}
+Column penalties: {1: 30}
+Max penalty in row P2. Choice of edge (2, 2)
+Row penalties: {0: 20}
+Column penalties: {1: 20}
+Max penalty in row P1. Choice of edge (1, 2)
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    0        600      600      
+P2    100      400      500      
+Ord   100      1000     
+
+
+
+--- STEPPING-STONE ITERATION 1 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    0        600      600      
+P2    100      400      500      
+Ord   100      1000     
+
+
+Current Total Cost: 33000
+--- POTENTIALS ---
+Potential P1 : 0
+Potential P2 : 30
+Potential C1 : -20
+Potential C2 : 20
+
+
+--- POTENTIAL COSTS ---
+      C1        C2        
+P1    -20      20       
+P2    10       50       
+
+
+--- MARGINAL COSTS ---
+      C1        C2        
+P1    50       -        
+P2    -        -        
+
+
+
+--- OPTIMAL SOLUTION REACHED ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    0        600      600      
+P2    100      400      500      
+Ord   100      1000     
+
+
+Minimal Transportation Cost: 33000

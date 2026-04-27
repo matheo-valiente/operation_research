@@ -1,0 +1,69 @@
+--- Execution Trace: Problem 5 | Algorithm: BH ---
+Row penalties: {0: 2, 1: 1, 2: 1}
+Column penalties: {0: 1, 1: 0, 2: 2}
+Max penalty in row P1. Choice of edge (1, 1)
+Row penalties: {1: 1, 2: 1}
+Column penalties: {0: 0, 1: 1, 2: 2}
+Max penalty in column C3. Choice of edge (2, 3)
+Row penalties: {1: 2, 2: 1}
+Column penalties: {0: 0, 1: 1}
+Max penalty in row P2. Choice of edge (2, 1)
+Row penalties: {2: 1}
+Column penalties: {0: 6, 1: 7}
+Max penalty in column C2. Choice of edge (3, 2)
+Row penalties: {2: 6}
+Column penalties: {0: 6}
+Max penalty in row P3. Choice of edge (3, 1)
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        C3        Prov
+P1    25       0        0        25       
+P2    5        0        20       25       
+P3    5        20       0        25       
+Ord   35       20       20       
+
+
+
+--- STEPPING-STONE ITERATION 1 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        C3        Prov
+P1    25       0        0        25       
+P2    5        0        20       25       
+P3    5        20       0        25       
+Ord   35       20       20       
+
+
+Current Total Cost: 425
+--- POTENTIALS ---
+Potential P1 : 0
+Potential P2 : 1
+Potential P3 : 1
+Potential C1 : 5
+Potential C2 : 6
+Potential C3 : 4
+
+
+--- POTENTIAL COSTS ---
+      C1        C2        C3        
+P1    5        6        4        
+P2    6        7        5        
+P3    6        7        5        
+
+
+--- MARGINAL COSTS ---
+      C1        C2        C3        
+P1    -        1        4        
+P2    -        1        -        
+P3    -        -        2        
+
+
+
+--- OPTIMAL SOLUTION REACHED ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        C3        Prov
+P1    25       0        0        25       
+P2    5        0        20       25       
+P3    5        20       0        25       
+Ord   35       20       20       
+
+
+Minimal Transportation Cost: 425

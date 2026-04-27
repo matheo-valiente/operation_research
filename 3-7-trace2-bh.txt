@@ -1,0 +1,58 @@
+--- Execution Trace: Problem 2 | Algorithm: BH ---
+Row penalties: {0: 10, 1: 20}
+Column penalties: {0: 20, 1: 10}
+Max penalty in row P2. Choice of edge (2, 2)
+Row penalties: {0: 10}
+Column penalties: {0: 10, 1: 20}
+Max penalty in column C2. Choice of edge (1, 2)
+Row penalties: {0: 10}
+Column penalties: {0: 10}
+Max penalty in row P1. Choice of edge (1, 1)
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    100      0        100      
+P2    0        100      100      
+Ord   100      100      
+
+
+
+--- STEPPING-STONE ITERATION 1 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    100      0        100      
+P2    0        100      100      
+Ord   100      100      
+
+
+Current Total Cost: 2000
+Graph not connected. Sub-graphs: [['C1', 'P1'], ['P2', 'C2']]
+Added epsilon to P1-C2 to connect graph.
+--- POTENTIALS ---
+Potential P1 : 0
+Potential P2 : -10
+Potential C1 : 10
+Potential C2 : 20
+
+
+--- POTENTIAL COSTS ---
+      C1        C2        
+P1    10       20       
+P2    0        10       
+
+
+--- MARGINAL COSTS ---
+      C1        C2        
+P1    -        -        
+P2    30       -        
+
+
+
+--- OPTIMAL SOLUTION REACHED ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        Prov
+P1    100      epsilon  100      
+P2    0        100      100      
+Ord   100      100      
+
+
+Minimal Transportation Cost: 2000

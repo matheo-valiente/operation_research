@@ -1,0 +1,154 @@
+--- Execution Trace: Problem 5 | Algorithm: NW ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        C3        Prov
+P1    25       0        0        25       
+P2    10       15       0        25       
+P3    0        5        20       25       
+Ord   35       20       20       
+
+
+
+--- STEPPING-STONE ITERATION 1 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        C3        Prov
+P1    25       0        0        25       
+P2    10       15       0        25       
+P3    0        5        20       25       
+Ord   35       20       20       
+
+
+Current Total Cost: 480
+--- POTENTIALS ---
+Potential P1 : 0
+Potential P2 : 1
+Potential P3 : 0
+Potential C1 : 5
+Potential C2 : 7
+Potential C3 : 7
+
+
+--- POTENTIAL COSTS ---
+      C1        C2        C3        
+P1    5        7        7        
+P2    6        8        8        
+P3    5        7        7        
+
+
+Best improving edge detected: P2-C3 (Gain: -3)
+--- MARGINAL COSTS ---
+      C1        C2        C3        
+P1    -        0        1        
+P2    -        -        -3       
+P3    1        -        -        
+
+
+Adding edge P2-C3 to the proposal.
+
+--- STEPPING-STONE ITERATION 2 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        C3        Prov
+P1    25       0        0        25       
+P2    10       15       epsilon  25       
+P3    0        5        20       25       
+Ord   35       20       20       
+
+
+Current Total Cost: 480
+Cycle detected: P2 -> C2 -> P3 -> C3 -> P2
+Maximization: delta = 15
+Deleted edge: P2-C2
+
+--- STEPPING-STONE ITERATION 2 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        C3        Prov
+P1    25       0        0        25       
+P2    10       0        15       25       
+P3    0        20       5        25       
+Ord   35       20       20       
+
+
+Current Total Cost: 435
+--- POTENTIALS ---
+Potential P1 : 0
+Potential P2 : 1
+Potential P3 : 3
+Potential C1 : 5
+Potential C2 : 4
+Potential C3 : 4
+
+
+--- POTENTIAL COSTS ---
+      C1        C2        C3        
+P1    5        4        4        
+P2    6        5        5        
+P3    8        7        7        
+
+
+Best improving edge detected: P3-C1 (Gain: -2)
+--- MARGINAL COSTS ---
+      C1        C2        C3        
+P1    -        3        4        
+P2    -        3        -        
+P3    -2       -        -        
+
+
+Adding edge P3-C1 to the proposal.
+
+--- STEPPING-STONE ITERATION 3 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        C3        Prov
+P1    25       0        0        25       
+P2    10       0        15       25       
+P3    epsilon  20       5        25       
+Ord   35       20       20       
+
+
+Current Total Cost: 435
+Cycle detected: C1 -> P2 -> C3 -> P3 -> C1
+Maximization: delta = 5
+Deleted edge: P3-C3
+
+--- STEPPING-STONE ITERATION 3 ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        C3        Prov
+P1    25       0        0        25       
+P2    5        0        20       25       
+P3    5        20       0        25       
+Ord   35       20       20       
+
+
+Current Total Cost: 425
+--- POTENTIALS ---
+Potential P1 : 0
+Potential P2 : 1
+Potential P3 : 1
+Potential C1 : 5
+Potential C2 : 6
+Potential C3 : 4
+
+
+--- POTENTIAL COSTS ---
+      C1        C2        C3        
+P1    5        6        4        
+P2    6        7        5        
+P3    6        7        5        
+
+
+--- MARGINAL COSTS ---
+      C1        C2        C3        
+P1    -        1        4        
+P2    -        1        -        
+P3    -        -        2        
+
+
+
+--- OPTIMAL SOLUTION REACHED ---
+--- TRANSPORTATION PROPOSAL ---
+      C1        C2        C3        Prov
+P1    25       0        0        25       
+P2    5        0        20       25       
+P3    5        20       0        25       
+Ord   35       20       20       
+
+
+Minimal Transportation Cost: 425
