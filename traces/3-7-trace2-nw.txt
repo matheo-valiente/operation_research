@@ -1,49 +1,54 @@
---- Execution Trace: Problem 2 | Algorithm: NW ---
---- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    100      0        100      
-P2    0        100      100      
+--- Execution trace : problem 2 | algo NW ---
+--- Group 3 - Team 7 ---
+
+--- COST MATRIX ---
+      C1       C2       Prov
+P1    10       20       100
+P2    30       10       100
 Ord   100      100      
 
+Initial proposal: North-West
 
 
 --- STEPPING-STONE ITERATION 1 ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    100      0        100      
-P2    0        100      100      
+      C1       C2       Prov
+P1    100      0        100
+P2    0        100      100
 Ord   100      100      
 
+Total transport cost = 2000
 
-Current Total Cost: 2000
-Graph not connected. Sub-graphs: [['C1', 'P1'], ['P2', 'C2']]
-Added epsilon to P1-C2 to connect graph.
+--- GRAPH NOT CONNECTED ---
+--- CONNECTED SUB-GRAPHS ---
+  Sub-graph 1: ['C1', 'P1']
+  Sub-graph 2: ['C2', 'P2']
+
+Added epsilon edge P1-C2 (cost 20) to connect graph.
+
 --- POTENTIALS ---
-Potential P1 : 0
-Potential P2 : -10
-Potential C1 : 10
-Potential C2 : 20
-
+  u(P1) = 0
+  u(P2) = -10
+  v(C1) = 10
+  v(C2) = 20
 
 --- POTENTIAL COSTS ---
-      C1        C2        
+      C1       C2       
 P1    10       20       
 P2    0        10       
 
-
 --- MARGINAL COSTS ---
-      C1        C2        
+      C1       C2       
 P1    -        -        
 P2    30       -        
 
+All marginal costs are >= 0 : OPTIMAL SOLUTION REACHED
 
-
---- OPTIMAL SOLUTION REACHED ---
+--- FINAL OPTIMAL PROPOSAL ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    100      epsilon  100      
-P2    0        100      100      
+      C1       C2       Prov
+P1    100      epsilon  100
+P2    0        100      100
 Ord   100      100      
 
-
-Minimal Transportation Cost: 2000
+Minimal transportation cost = 2000

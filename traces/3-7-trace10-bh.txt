@@ -1,143 +1,163 @@
---- Execution Trace: Problem 10 | Algorithm: BH ---
-Row penalties: {0: 1, 1: 18, 2: 0}
-Column penalties: {0: 49, 1: 20, 2: 9, 3: 13, 4: 5, 5: 8, 6: 16}
-Max penalty in column C1. Choice of edge (2, 1)
-Row penalties: {0: 1, 2: 0}
-Column penalties: {0: 250, 1: 20, 2: 15, 3: 13, 4: 8, 5: 8, 6: 17}
-Max penalty in column C1. Choice of edge (3, 1)
-Row penalties: {0: 1, 2: 0}
-Column penalties: {1: 20, 2: 15, 3: 13, 4: 8, 5: 8, 6: 17}
-Max penalty in column C2. Choice of edge (1, 2)
-Row penalties: {2: 0}
-Column penalties: {1: 40, 2: 30, 3: 3, 4: 25, 5: 26, 6: 3}
-Max penalty in column C2. Choice of edge (3, 2)
-Row penalties: {2: 0}
-Column penalties: {2: 30, 3: 3, 4: 25, 5: 26, 6: 3}
-Max penalty in column C3. Choice of edge (3, 3)
-Row penalties: {2: 0}
-Column penalties: {3: 3, 4: 25, 5: 26, 6: 3}
-Max penalty in column C6. Choice of edge (3, 6)
-Row penalties: {2: 0}
-Column penalties: {3: 3, 4: 25, 6: 3}
-Max penalty in column C5. Choice of edge (3, 5)
-Row penalties: {2: 0}
-Column penalties: {3: 3, 6: 3}
-Max penalty in column C4. Choice of edge (3, 4)
-Row penalties: {2: 3}
-Column penalties: {6: 3}
-Max penalty in row P3. Choice of edge (3, 7)
---- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    0        500      0        0        0        0        0        500      
-P2    500      0        0        0        0        0        0        500      
-P3    0        0        500      500      500      500      500      2500     
+--- Execution trace : problem 10 | algo BH ---
+--- Group 3 - Team 7 ---
+
+--- COST MATRIX ---
+      C1       C2       C3       C4       C5       C6       C7       Prov
+P1    300      20       15       16       17       18       20       500
+P2    1        50       24       30       22       27       19       500
+P3    50       40       30       3        25       26       3        2500
 Ord   500      500      500      500      500      500      500      
 
+Initial proposal: Balas-Hammer
+
+--- BH STEP 1 ---
+  Row penalties:    P1=1, P2=18, P3=0
+  Column penalties: C1=49, C2=20, C3=9, C4=13, C5=5, C6=8, C7=16
+  Max penalty in column C1 (=49) -> fill edge P2-C1
+  Quantity assigned: 500
+
+--- BH STEP 2 ---
+  Row penalties:    P1=1, P3=0
+  Column penalties: C2=20, C3=15, C4=13, C5=8, C6=8, C7=17
+  Max penalty in column C2 (=20) -> fill edge P1-C2
+  Quantity assigned: 500
+
+--- BH STEP 3 ---
+  Row penalties:    P3=0
+  Column penalties: C3=30, C4=3, C5=25, C6=26, C7=3
+  Max penalty in column C3 (=30) -> fill edge P3-C3
+  Quantity assigned: 500
+
+--- BH STEP 4 ---
+  Row penalties:    P3=0
+  Column penalties: C4=3, C5=25, C6=26, C7=3
+  Max penalty in column C6 (=26) -> fill edge P3-C6
+  Quantity assigned: 500
+
+--- BH STEP 5 ---
+  Row penalties:    P3=0
+  Column penalties: C4=3, C5=25, C7=3
+  Max penalty in column C5 (=25) -> fill edge P3-C5
+  Quantity assigned: 500
+
+--- BH STEP 6 ---
+  Row penalties:    P3=0
+  Column penalties: C4=3, C7=3
+  Max penalty in column C4 (=3) -> fill edge P3-C4
+  Quantity assigned: 500
+
+--- BH STEP 7 ---
+  Row penalties:    P3=3
+  Column penalties: C7=3
+  Max penalty in row P3 (=3) -> fill edge P3-C7
+  Quantity assigned: 500
 
 
 --- STEPPING-STONE ITERATION 1 ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    0        500      0        0        0        0        0        500      
-P2    500      0        0        0        0        0        0        500      
-P3    0        0        500      500      500      500      500      2500     
+      C1       C2       C3       C4       C5       C6       C7       Prov
+P1    0        500      0        0        0        0        0        500
+P2    500      0        0        0        0        0        0        500
+P3    0        0        500      500      500      500      500      2500
 Ord   500      500      500      500      500      500      500      
 
+Total transport cost = 54000
 
-Current Total Cost: 54000
-Graph not connected. Sub-graphs: [['C2', 'P1'], ['P2', 'C1'], ['C6', 'C5', 'C4', 'C3', 'C7', 'P3']]
-Added epsilon to P1-C3 to connect graph.
-Graph not connected. Sub-graphs: [['C6', 'P1', 'C5', 'C4', 'C3', 'C2', 'C7', 'P3'], ['P2', 'C1']]
-Added epsilon to P2-C7 to connect graph.
+--- GRAPH NOT CONNECTED ---
+--- CONNECTED SUB-GRAPHS ---
+  Sub-graph 1: ['C2', 'P1']
+  Sub-graph 2: ['C1', 'P2']
+  Sub-graph 3: ['C3', 'C4', 'C5', 'C6', 'C7', 'P3']
+
+Added epsilon edge P1-C3 (cost 15) to connect graph.
+
+--- GRAPH NOT CONNECTED ---
+--- CONNECTED SUB-GRAPHS ---
+  Sub-graph 1: ['C2', 'C3', 'C4', 'C5', 'C6', 'C7', 'P1', 'P3']
+  Sub-graph 2: ['C1', 'P2']
+
+Added epsilon edge P2-C7 (cost 19) to connect graph.
+
 --- POTENTIALS ---
-Potential P1 : 0
-Potential P2 : 31
-Potential P3 : 15
-Potential C1 : -30
-Potential C2 : 20
-Potential C3 : 15
-Potential C4 : -12
-Potential C5 : 10
-Potential C6 : 11
-Potential C7 : -12
-
+  u(P1) = 0
+  u(P2) = 31
+  u(P3) = 15
+  v(C1) = -30
+  v(C2) = 20
+  v(C3) = 15
+  v(C4) = -12
+  v(C5) = 10
+  v(C6) = 11
+  v(C7) = -12
 
 --- POTENTIAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        
+      C1       C2       C3       C4       C5       C6       C7       
 P1    -30      20       15       -12      10       11       -12      
 P2    1        51       46       19       41       42       19       
 P3    -15      35       30       3        25       26       3        
 
-
-Best improving edge detected: P2-C3 (Gain: -22)
 --- MARGINAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        
+      C1       C2       C3       C4       C5       C6       C7       
 P1    330      -        -        28       7        7        32       
 P2    -        -1       -22      11       -19      -15      -        
 P3    65       5        -        -        -        -        -        
 
+Best improving edge: P2-C3 (marginal cost = -22)
+Adding edge P2-C3 as epsilon to the proposal.
 
-Adding edge P2-C3 to the proposal.
 
 --- STEPPING-STONE ITERATION 2 ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    0        500      epsilon  0        0        0        0        500      
-P2    500      0        epsilon  0        0        0        epsilon  500      
-P3    0        0        500      500      500      500      500      2500     
+      C1       C2       C3       C4       C5       C6       C7       Prov
+P1    0        500      epsilon  0        0        0        0        500
+P2    500      0        epsilon  0        0        0        epsilon  500
+P3    0        0        500      500      500      500      500      2500
 Ord   500      500      500      500      500      500      500      
 
+Total transport cost = 54000
 
-Current Total Cost: 54000
-Cycle detected: C3 -> P2 -> C7 -> P3 -> C3
-Maximization: delta = 0
-Deleted edge: P2-C7
+--- TRANSPORT MAXIMIZATION ON CYCLE ---
+  Cycle: C3 -> P3 -> C7 -> P2 -> C3
+  Sign assignment along the cycle:
+    + P2-C3 (current = epsilon)
+    - P3-C3 (current = 500)
+    + P3-C7 (current = 500)
+    - P2-C7 (current = epsilon)
+  delta = min of '-' cells = 0
+  Deleted edge: P2-C7
 
---- STEPPING-STONE ITERATION 2 ---
---- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    0        500      epsilon  0        0        0        0        500      
-P2    500      0        epsilon  0        0        0        0        500      
-P3    0        0        500      500      500      500      500      2500     
-Ord   500      500      500      500      500      500      500      
-
-
-Current Total Cost: 54000
 --- POTENTIALS ---
-Potential P1 : 0
-Potential P2 : 9
-Potential P3 : 15
-Potential C1 : -8
-Potential C2 : 20
-Potential C3 : 15
-Potential C4 : -12
-Potential C5 : 10
-Potential C6 : 11
-Potential C7 : -12
-
+  u(P1) = 0
+  u(P2) = 9
+  u(P3) = 15
+  v(C1) = -8
+  v(C2) = 20
+  v(C3) = 15
+  v(C4) = -12
+  v(C5) = 10
+  v(C6) = 11
+  v(C7) = -12
 
 --- POTENTIAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        
+      C1       C2       C3       C4       C5       C6       C7       
 P1    -8       20       15       -12      10       11       -12      
 P2    1        29       24       -3       19       20       -3       
 P3    7        35       30       3        25       26       3        
 
-
 --- MARGINAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        
+      C1       C2       C3       C4       C5       C6       C7       
 P1    308      -        -        28       7        7        32       
 P2    -        21       -        33       3        7        22       
 P3    43       5        -        -        -        -        -        
 
+All marginal costs are >= 0 : OPTIMAL SOLUTION REACHED
 
-
---- OPTIMAL SOLUTION REACHED ---
+--- FINAL OPTIMAL PROPOSAL ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    0        500      epsilon  0        0        0        0        500      
-P2    500      0        epsilon  0        0        0        0        500      
-P3    0        0        500      500      500      500      500      2500     
+      C1       C2       C3       C4       C5       C6       C7       Prov
+P1    0        500      epsilon  0        0        0        0        500
+P2    500      0        epsilon  0        0        0        0        500
+P3    0        0        500      500      500      500      500      2500
 Ord   500      500      500      500      500      500      500      
 
-
-Minimal Transportation Cost: 54000
+Minimal transportation cost = 54000

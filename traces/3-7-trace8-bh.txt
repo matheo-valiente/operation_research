@@ -1,83 +1,101 @@
---- Execution Trace: Problem 8 | Algorithm: BH ---
-Row penalties: {0: 30, 1: 40, 2: 15, 3: 10, 4: 4}
-Column penalties: {0: 2, 1: 12}
-Max penalty in row P2. Choice of edge (2, 1)
-Row penalties: {0: 30, 2: 15, 3: 10, 4: 4}
-Column penalties: {0: 23, 1: 12}
-Max penalty in row P1. Choice of edge (1, 2)
-Row penalties: {2: 15, 3: 10, 4: 4}
-Column penalties: {0: 23, 1: 32}
-Max penalty in column C2. Choice of edge (5, 2)
-Row penalties: {2: 15, 3: 10}
-Column penalties: {0: 20, 1: 5}
-Max penalty in column C1. Choice of edge (4, 1)
-Row penalties: {2: 40, 3: 45}
-Column penalties: {1: 5}
-Max penalty in row P4. Choice of edge (4, 2)
-Row penalties: {2: 40}
-Column penalties: {1: 40}
-Max penalty in row P3. Choice of edge (3, 2)
---- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    0        100      100      
-P2    200      0        200      
-P3    0        100      100      
-P4    100      100      200      
-P5    0        200      200      
+--- Execution trace : problem 8 | algo BH ---
+--- Group 3 - Team 7 ---
+
+--- COST MATRIX ---
+      C1       C2       Prov
+P1    50       20       100
+P2    10       50       200
+P3    55       40       100
+P4    35       45       200
+P5    12       8        200
 Ord   300      500      
 
+Initial proposal: Balas-Hammer
+
+--- BH STEP 1 ---
+  Row penalties:    P1=30, P2=40, P3=15, P4=10, P5=4
+  Column penalties: C1=2, C2=12
+  Max penalty in row P2 (=40) -> fill edge P2-C1
+  Quantity assigned: 200
+
+--- BH STEP 2 ---
+  Row penalties:    P1=30, P3=15, P4=10, P5=4
+  Column penalties: C1=23, C2=12
+  Max penalty in row P1 (=30) -> fill edge P1-C2
+  Quantity assigned: 100
+
+--- BH STEP 3 ---
+  Row penalties:    P3=15, P4=10, P5=4
+  Column penalties: C1=23, C2=32
+  Max penalty in column C2 (=32) -> fill edge P5-C2
+  Quantity assigned: 200
+
+--- BH STEP 4 ---
+  Row penalties:    P3=15, P4=10
+  Column penalties: C1=20, C2=5
+  Max penalty in column C1 (=20) -> fill edge P4-C1
+  Quantity assigned: 100
+
+--- BH STEP 5 ---
+  Row penalties:    P3=40, P4=45
+  Column penalties: C2=5
+  Max penalty in row P4 (=45) -> fill edge P4-C2
+  Quantity assigned: 100
+
+--- BH STEP 6 ---
+  Row penalties:    P3=40
+  Column penalties: C2=40
+  Max penalty in row P3 (=40) -> fill edge P3-C2
+  Quantity assigned: 100
 
 
 --- STEPPING-STONE ITERATION 1 ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    0        100      100      
-P2    200      0        200      
-P3    0        100      100      
-P4    100      100      200      
-P5    0        200      200      
+      C1       C2       Prov
+P1    0        100      100
+P2    200      0        200
+P3    0        100      100
+P4    100      100      200
+P5    0        200      200
 Ord   300      500      
 
+Total transport cost = 17600
 
-Current Total Cost: 17600
 --- POTENTIALS ---
-Potential P1 : 0
-Potential P2 : 0
-Potential P3 : 20
-Potential P4 : 25
-Potential P5 : -12
-Potential C1 : 10
-Potential C2 : 20
-
+  u(P1) = 0
+  u(P2) = 0
+  u(P3) = 20
+  u(P4) = 25
+  u(P5) = -12
+  v(C1) = 10
+  v(C2) = 20
 
 --- POTENTIAL COSTS ---
-      C1        C2        
+      C1       C2       
 P1    10       20       
 P2    10       20       
 P3    30       40       
 P4    35       45       
 P5    -2       8        
 
-
 --- MARGINAL COSTS ---
-      C1        C2        
+      C1       C2       
 P1    40       -        
 P2    -        30       
 P3    25       -        
 P4    -        -        
 P5    14       -        
 
+All marginal costs are >= 0 : OPTIMAL SOLUTION REACHED
 
-
---- OPTIMAL SOLUTION REACHED ---
+--- FINAL OPTIMAL PROPOSAL ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    0        100      100      
-P2    200      0        200      
-P3    0        100      100      
-P4    100      100      200      
-P5    0        200      200      
+      C1       C2       Prov
+P1    0        100      100
+P2    200      0        200
+P3    0        100      100
+P4    100      100      200
+P5    0        200      200
 Ord   300      500      
 
-
-Minimal Transportation Cost: 17600
+Minimal transportation cost = 17600

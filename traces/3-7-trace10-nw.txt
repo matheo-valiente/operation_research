@@ -1,224 +1,169 @@
---- Execution Trace: Problem 10 | Algorithm: NW ---
---- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    500      0        0        0        0        0        0        500      
-P2    0        500      0        0        0        0        0        500      
-P3    0        0        500      500      500      500      500      2500     
+--- Execution trace : problem 10 | algo NW ---
+--- Group 3 - Team 7 ---
+
+--- COST MATRIX ---
+      C1       C2       C3       C4       C5       C6       C7       Prov
+P1    300      20       15       16       17       18       20       500
+P2    1        50       24       30       22       27       19       500
+P3    50       40       30       3        25       26       3        2500
 Ord   500      500      500      500      500      500      500      
 
+Initial proposal: North-West
 
 
 --- STEPPING-STONE ITERATION 1 ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    500      0        0        0        0        0        0        500      
-P2    0        500      0        0        0        0        0        500      
-P3    0        0        500      500      500      500      500      2500     
+      C1       C2       C3       C4       C5       C6       C7       Prov
+P1    500      0        0        0        0        0        0        500
+P2    0        500      0        0        0        0        0        500
+P3    0        0        500      500      500      500      500      2500
 Ord   500      500      500      500      500      500      500      
 
+Total transport cost = 218500
 
-Current Total Cost: 218500
-Graph not connected. Sub-graphs: [['C1', 'P1'], ['P2', 'C2'], ['C6', 'C5', 'C4', 'C3', 'C7', 'P3']]
-Added epsilon to P2-C1 to connect graph.
-Graph not connected. Sub-graphs: [['C1', 'P2', 'C2', 'P1'], ['C6', 'C5', 'C4', 'C3', 'C7', 'P3']]
-Added epsilon to P1-C3 to connect graph.
+--- GRAPH NOT CONNECTED ---
+--- CONNECTED SUB-GRAPHS ---
+  Sub-graph 1: ['C1', 'P1']
+  Sub-graph 2: ['C2', 'P2']
+  Sub-graph 3: ['C3', 'C4', 'C5', 'C6', 'C7', 'P3']
+
+Added epsilon edge P2-C1 (cost 1) to connect graph.
+
+--- GRAPH NOT CONNECTED ---
+--- CONNECTED SUB-GRAPHS ---
+  Sub-graph 1: ['C1', 'C2', 'P1', 'P2']
+  Sub-graph 2: ['C3', 'C4', 'C5', 'C6', 'C7', 'P3']
+
+Added epsilon edge P1-C3 (cost 15) to connect graph.
+
 --- POTENTIALS ---
-Potential P1 : 0
-Potential P2 : -299
-Potential P3 : 15
-Potential C1 : 300
-Potential C2 : 349
-Potential C3 : 15
-Potential C4 : -12
-Potential C5 : 10
-Potential C6 : 11
-Potential C7 : -12
-
+  u(P1) = 0
+  u(P2) = -299
+  u(P3) = 15
+  v(C1) = 300
+  v(C2) = 349
+  v(C3) = 15
+  v(C4) = -12
+  v(C5) = 10
+  v(C6) = 11
+  v(C7) = -12
 
 --- POTENTIAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        
+      C1       C2       C3       C4       C5       C6       C7       
 P1    300      349      15       -12      10       11       -12      
 P2    1        50       -284     -311     -289     -288     -311     
 P3    315      364      30       3        25       26       3        
 
-
-Best improving edge detected: P1-C2 (Gain: -329)
 --- MARGINAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        
+      C1       C2       C3       C4       C5       C6       C7       
 P1    -        -329     -        28       7        7        32       
 P2    -        -        308      341      311      315      330      
 P3    -265     -324     -        -        -        -        -        
 
+Best improving edge: P1-C2 (marginal cost = -329)
+Adding edge P1-C2 as epsilon to the proposal.
 
-Adding edge P1-C2 to the proposal.
 
 --- STEPPING-STONE ITERATION 2 ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    500      epsilon  epsilon  0        0        0        0        500      
-P2    epsilon  500      0        0        0        0        0        500      
-P3    0        0        500      500      500      500      500      2500     
+      C1       C2       C3       C4       C5       C6       C7       Prov
+P1    500      epsilon  epsilon  0        0        0        0        500
+P2    epsilon  500      0        0        0        0        0        500
+P3    0        0        500      500      500      500      500      2500
 Ord   500      500      500      500      500      500      500      
 
+Total transport cost = 218500
 
-Current Total Cost: 218500
-Cycle detected: P1 -> C1 -> P2 -> C2 -> P1
-Maximization: delta = 500
-Deleted edge: P1-C1
+--- TRANSPORT MAXIMIZATION ON CYCLE ---
+  Cycle: P1 -> C2 -> P2 -> C1 -> P1
+  Sign assignment along the cycle:
+    + P1-C2 (current = epsilon)
+    - P2-C2 (current = 500)
+    + P2-C1 (current = epsilon)
+    - P1-C1 (current = 500)
+  delta = min of '-' cells = 500
+  Deleted edge: P2-C2
 
---- STEPPING-STONE ITERATION 2 ---
---- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    0        500      epsilon  0        0        0        0        500      
-P2    500      epsilon  0        0        0        0        0        500      
-P3    0        0        500      500      500      500      500      2500     
-Ord   500      500      500      500      500      500      500      
-
-
-Current Total Cost: 54000
 --- POTENTIALS ---
-Potential P1 : 0
-Potential P2 : 30
-Potential P3 : 15
-Potential C1 : -29
-Potential C2 : 20
-Potential C3 : 15
-Potential C4 : -12
-Potential C5 : 10
-Potential C6 : 11
-Potential C7 : -12
-
+  u(P1) = 0
+  u(P2) = -299
+  u(P3) = 15
+  v(C1) = 300
+  v(C2) = 20
+  v(C3) = 15
+  v(C4) = -12
+  v(C5) = 10
+  v(C6) = 11
+  v(C7) = -12
 
 --- POTENTIAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        
-P1    -29      20       15       -12      10       11       -12      
-P2    1        50       45       18       40       41       18       
-P3    -14      35       30       3        25       26       3        
+      C1       C2       C3       C4       C5       C6       C7       
+P1    300      20       15       -12      10       11       -12      
+P2    1        -279     -284     -311     -289     -288     -311     
+P3    315      35       30       3        25       26       3        
 
-
-Best improving edge detected: P2-C3 (Gain: -21)
 --- MARGINAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        
-P1    329      -        -        28       7        7        32       
-P2    -        -        -21      12       -18      -14      1        
-P3    64       5        -        -        -        -        -        
+      C1       C2       C3       C4       C5       C6       C7       
+P1    -        -        -        28       7        7        32       
+P2    -        329      308      341      311      315      330      
+P3    -265     5        -        -        -        -        -        
 
+Best improving edge: P3-C1 (marginal cost = -265)
+Adding edge P3-C1 as epsilon to the proposal.
 
-Adding edge P2-C3 to the proposal.
 
 --- STEPPING-STONE ITERATION 3 ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    0        500      epsilon  0        0        0        0        500      
-P2    500      epsilon  epsilon  0        0        0        0        500      
-P3    0        0        500      500      500      500      500      2500     
+      C1       C2       C3       C4       C5       C6       C7       Prov
+P1    epsilon  500      epsilon  0        0        0        0        500
+P2    500      0        0        0        0        0        0        500
+P3    epsilon  0        500      500      500      500      500      2500
 Ord   500      500      500      500      500      500      500      
 
+Total transport cost = 54000
 
-Current Total Cost: 54000
-Cycle detected: P1 -> C2 -> P2 -> C3 -> P1
-Maximization: delta = 0
-Deleted edge: P1-C3
+--- TRANSPORT MAXIMIZATION ON CYCLE ---
+  Cycle: P1 -> C3 -> P3 -> C1 -> P1
+  Sign assignment along the cycle:
+    + P3-C1 (current = epsilon)
+    - P1-C1 (current = epsilon)
+    + P1-C3 (current = epsilon)
+    - P3-C3 (current = 500)
+  delta = min of '-' cells = 0
+  Deleted edge: P1-C1
 
---- STEPPING-STONE ITERATION 3 ---
---- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    0        500      0        0        0        0        0        500      
-P2    500      epsilon  epsilon  0        0        0        0        500      
-P3    0        0        500      500      500      500      500      2500     
-Ord   500      500      500      500      500      500      500      
-
-
-Current Total Cost: 54000
 --- POTENTIALS ---
-Potential P1 : 0
-Potential P2 : 30
-Potential P3 : 36
-Potential C1 : -29
-Potential C2 : 20
-Potential C3 : -6
-Potential C4 : -33
-Potential C5 : -11
-Potential C6 : -10
-Potential C7 : -33
-
+  u(P1) = 0
+  u(P2) = -34
+  u(P3) = 15
+  v(C1) = 35
+  v(C2) = 20
+  v(C3) = 15
+  v(C4) = -12
+  v(C5) = 10
+  v(C6) = 11
+  v(C7) = -12
 
 --- POTENTIAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        
-P1    -29      20       -6       -33      -11      -10      -33      
-P2    1        50       24       -3       19       20       -3       
-P3    7        56       30       3        25       26       3        
-
-
-Best improving edge detected: P3-C2 (Gain: -16)
---- MARGINAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        
-P1    329      -        21       49       28       28       53       
-P2    -        -        -        33       3        7        22       
-P3    43       -16      -        -        -        -        -        
-
-
-Adding edge P3-C2 to the proposal.
-
---- STEPPING-STONE ITERATION 4 ---
---- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    0        500      0        0        0        0        0        500      
-P2    500      epsilon  epsilon  0        0        0        0        500      
-P3    0        epsilon  500      500      500      500      500      2500     
-Ord   500      500      500      500      500      500      500      
-
-
-Current Total Cost: 54000
-Cycle detected: C2 -> P2 -> C3 -> P3 -> C2
-Maximization: delta = 0
-Deleted edge: P2-C2
-
---- STEPPING-STONE ITERATION 4 ---
---- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    0        500      0        0        0        0        0        500      
-P2    500      0        epsilon  0        0        0        0        500      
-P3    0        epsilon  500      500      500      500      500      2500     
-Ord   500      500      500      500      500      500      500      
-
-
-Current Total Cost: 54000
---- POTENTIALS ---
-Potential P1 : 0
-Potential P2 : 14
-Potential P3 : 20
-Potential C1 : -13
-Potential C2 : 20
-Potential C3 : 10
-Potential C4 : -17
-Potential C5 : 5
-Potential C6 : 6
-Potential C7 : -17
-
-
---- POTENTIAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        
-P1    -13      20       10       -17      5        6        -17      
-P2    1        34       24       -3       19       20       -3       
-P3    7        40       30       3        25       26       3        
-
+      C1       C2       C3       C4       C5       C6       C7       
+P1    35       20       15       -12      10       11       -12      
+P2    1        -14      -19      -46      -24      -23      -46      
+P3    50       35       30       3        25       26       3        
 
 --- MARGINAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        
-P1    313      -        5        33       12       12       37       
-P2    -        16       -        33       3        7        22       
-P3    43       -        -        -        -        -        -        
+      C1       C2       C3       C4       C5       C6       C7       
+P1    265      -        -        28       7        7        32       
+P2    -        64       43       76       46       50       65       
+P3    -        5        -        -        -        -        -        
 
+All marginal costs are >= 0 : OPTIMAL SOLUTION REACHED
 
-
---- OPTIMAL SOLUTION REACHED ---
+--- FINAL OPTIMAL PROPOSAL ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        Prov
-P1    0        500      0        0        0        0        0        500      
-P2    500      0        epsilon  0        0        0        0        500      
-P3    0        epsilon  500      500      500      500      500      2500     
+      C1       C2       C3       C4       C5       C6       C7       Prov
+P1    0        500      epsilon  0        0        0        0        500
+P2    500      0        0        0        0        0        0        500
+P3    epsilon  0        500      500      500      500      500      2500
 Ord   500      500      500      500      500      500      500      
 
-
-Minimal Transportation Cost: 54000
+Minimal transportation cost = 54000

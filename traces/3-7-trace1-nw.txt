@@ -1,93 +1,93 @@
---- Execution Trace: Problem 1 | Algorithm: NW ---
---- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    100      0        100      
-P2    0        100      100      
+--- Execution trace : problem 1 | algo NW ---
+--- Group 3 - Team 7 ---
+
+--- COST MATRIX ---
+      C1       C2       Prov
+P1    30       20       100
+P2    10       50       100
 Ord   100      100      
 
+Initial proposal: North-West
 
 
 --- STEPPING-STONE ITERATION 1 ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    100      0        100      
-P2    0        100      100      
+      C1       C2       Prov
+P1    100      0        100
+P2    0        100      100
 Ord   100      100      
 
+Total transport cost = 8000
 
-Current Total Cost: 8000
-Graph not connected. Sub-graphs: [['C1', 'P1'], ['P2', 'C2']]
-Added epsilon to P2-C1 to connect graph.
+--- GRAPH NOT CONNECTED ---
+--- CONNECTED SUB-GRAPHS ---
+  Sub-graph 1: ['C1', 'P1']
+  Sub-graph 2: ['C2', 'P2']
+
+Added epsilon edge P2-C1 (cost 10) to connect graph.
+
 --- POTENTIALS ---
-Potential P1 : 0
-Potential P2 : -20
-Potential C1 : 30
-Potential C2 : 70
-
+  u(P1) = 0
+  u(P2) = -20
+  v(C1) = 30
+  v(C2) = 70
 
 --- POTENTIAL COSTS ---
-      C1        C2        
+      C1       C2       
 P1    30       70       
 P2    10       50       
 
-
-Best improving edge detected: P1-C2 (Gain: -50)
 --- MARGINAL COSTS ---
-      C1        C2        
+      C1       C2       
 P1    -        -50      
 P2    -        -        
 
+Best improving edge: P1-C2 (marginal cost = -50)
+Adding edge P1-C2 as epsilon to the proposal.
 
-Adding edge P1-C2 to the proposal.
 
 --- STEPPING-STONE ITERATION 2 ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    100      epsilon  100      
-P2    epsilon  100      100      
+      C1       C2       Prov
+P1    100      epsilon  100
+P2    epsilon  100      100
 Ord   100      100      
 
+Total transport cost = 8000
 
-Current Total Cost: 8000
-Cycle detected: P1 -> C1 -> P2 -> C2 -> P1
-Maximization: delta = 100
-Deleted edge: P1-C1
+--- TRANSPORT MAXIMIZATION ON CYCLE ---
+  Cycle: P1 -> C2 -> P2 -> C1 -> P1
+  Sign assignment along the cycle:
+    + P1-C2 (current = epsilon)
+    - P2-C2 (current = 100)
+    + P2-C1 (current = epsilon)
+    - P1-C1 (current = 100)
+  delta = min of '-' cells = 100
+  Deleted edge: P2-C2
 
---- STEPPING-STONE ITERATION 2 ---
---- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    0        100      100      
-P2    100      epsilon  100      
-Ord   100      100      
-
-
-Current Total Cost: 3000
 --- POTENTIALS ---
-Potential P1 : 0
-Potential P2 : 30
-Potential C1 : -20
-Potential C2 : 20
-
+  u(P1) = 0
+  u(P2) = -20
+  v(C1) = 30
+  v(C2) = 20
 
 --- POTENTIAL COSTS ---
-      C1        C2        
-P1    -20      20       
-P2    10       50       
-
+      C1       C2       
+P1    30       20       
+P2    10       0        
 
 --- MARGINAL COSTS ---
-      C1        C2        
-P1    50       -        
-P2    -        -        
+      C1       C2       
+P1    -        -        
+P2    -        50       
 
+All marginal costs are >= 0 : OPTIMAL SOLUTION REACHED
 
-
---- OPTIMAL SOLUTION REACHED ---
+--- FINAL OPTIMAL PROPOSAL ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    0        100      100      
-P2    100      epsilon  100      
+      C1       C2       Prov
+P1    epsilon  100      100
+P2    100      0        100
 Ord   100      100      
 
-
-Minimal Transportation Cost: 3000
+Minimal transportation cost = 3000

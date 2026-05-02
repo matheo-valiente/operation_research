@@ -1,58 +1,66 @@
---- Execution Trace: Problem 1 | Algorithm: BH ---
-Row penalties: {0: 10, 1: 40}
-Column penalties: {0: 20, 1: 30}
-Max penalty in row P2. Choice of edge (2, 1)
-Row penalties: {0: 10}
-Column penalties: {0: 30, 1: 20}
-Max penalty in column C1. Choice of edge (1, 1)
-Row penalties: {0: 20}
-Column penalties: {1: 20}
-Max penalty in row P1. Choice of edge (1, 2)
---- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    0        100      100      
-P2    100      0        100      
+--- Execution trace : problem 1 | algo BH ---
+--- Group 3 - Team 7 ---
+
+--- COST MATRIX ---
+      C1       C2       Prov
+P1    30       20       100
+P2    10       50       100
 Ord   100      100      
 
+Initial proposal: Balas-Hammer
+
+--- BH STEP 1 ---
+  Row penalties:    P1=10, P2=40
+  Column penalties: C1=20, C2=30
+  Max penalty in row P2 (=40) -> fill edge P2-C1
+  Quantity assigned: 100
+
+--- BH STEP 2 ---
+  Row penalties:    P1=20
+  Column penalties: C2=20
+  Max penalty in row P1 (=20) -> fill edge P1-C2
+  Quantity assigned: 100
 
 
 --- STEPPING-STONE ITERATION 1 ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    0        100      100      
-P2    100      0        100      
+      C1       C2       Prov
+P1    0        100      100
+P2    100      0        100
 Ord   100      100      
 
+Total transport cost = 3000
 
-Current Total Cost: 3000
-Graph not connected. Sub-graphs: [['C2', 'P1'], ['P2', 'C1']]
-Added epsilon to P1-C1 to connect graph.
+--- GRAPH NOT CONNECTED ---
+--- CONNECTED SUB-GRAPHS ---
+  Sub-graph 1: ['C2', 'P1']
+  Sub-graph 2: ['C1', 'P2']
+
+Added epsilon edge P1-C1 (cost 30) to connect graph.
+
 --- POTENTIALS ---
-Potential P1 : 0
-Potential P2 : -20
-Potential C1 : 30
-Potential C2 : 20
-
+  u(P1) = 0
+  u(P2) = -20
+  v(C1) = 30
+  v(C2) = 20
 
 --- POTENTIAL COSTS ---
-      C1        C2        
+      C1       C2       
 P1    30       20       
 P2    10       0        
 
-
 --- MARGINAL COSTS ---
-      C1        C2        
+      C1       C2       
 P1    -        -        
 P2    -        50       
 
+All marginal costs are >= 0 : OPTIMAL SOLUTION REACHED
 
-
---- OPTIMAL SOLUTION REACHED ---
+--- FINAL OPTIMAL PROPOSAL ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        Prov
-P1    epsilon  100      100      
-P2    100      0        100      
+      C1       C2       Prov
+P1    epsilon  100      100
+P2    100      0        100
 Ord   100      100      
 
-
-Minimal Transportation Cost: 3000
+Minimal transportation cost = 3000

@@ -1,179 +1,268 @@
---- Execution Trace: Problem 11 | Algorithm: BH ---
-Row penalties: {0: 1, 1: 1, 2: 1, 3: 1, 4: 0, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {0: 10, 1: 10, 2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C1. Choice of edge (1, 1)
-Row penalties: {1: 1, 2: 1, 3: 1, 4: 0, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {0: 10, 1: 10, 2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C1. Choice of edge (2, 1)
-Row penalties: {2: 1, 3: 1, 4: 0, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {0: 10, 1: 10, 2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C1. Choice of edge (3, 1)
-Row penalties: {3: 1, 4: 0, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {0: 10, 1: 9, 2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C1. Choice of edge (4, 1)
-Row penalties: {4: 0, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {0: 10, 1: 11, 2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C2. Choice of edge (5, 2)
-Row penalties: {5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {0: 10, 1: 10, 2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C1. Choice of edge (6, 1)
-Row penalties: {5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {1: 10, 2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C2. Choice of edge (6, 2)
-Row penalties: {6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {1: 10, 2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C2. Choice of edge (7, 2)
-Row penalties: {6: 1, 7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C3. Choice of edge (7, 3)
-Row penalties: {7: 1, 8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C3. Choice of edge (8, 3)
-Row penalties: {8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C3. Choice of edge (9, 3)
-Row penalties: {8: 1, 9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C4. Choice of edge (9, 4)
-Row penalties: {9: 1, 10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C4. Choice of edge (10, 4)
-Row penalties: {10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C4. Choice of edge (11, 4)
-Row penalties: {10: 1, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C5. Choice of edge (11, 5)
-Row penalties: {11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C5. Choice of edge (12, 5)
-Row penalties: {12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C5. Choice of edge (13, 5)
-Row penalties: {12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C6. Choice of edge (13, 6)
-Row penalties: {13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {5: 10, 6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C6. Choice of edge (14, 6)
-Row penalties: {13: 1, 14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C7. Choice of edge (14, 7)
-Row penalties: {14: 1, 15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C7. Choice of edge (15, 7)
-Row penalties: {15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {6: 10, 7: 10, 8: 10, 9: 10}
-Max penalty in column C7. Choice of edge (16, 7)
-Row penalties: {15: 1, 16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {7: 10, 8: 10, 9: 10}
-Max penalty in column C8. Choice of edge (16, 8)
-Row penalties: {16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {7: 10, 8: 10, 9: 10}
-Max penalty in column C8. Choice of edge (17, 8)
-Row penalties: {16: 1, 17: 1, 18: 1, 19: 1}
-Column penalties: {8: 10, 9: 10}
-Max penalty in column C9. Choice of edge (17, 9)
-Row penalties: {17: 1, 18: 1, 19: 1}
-Column penalties: {8: 10, 9: 10}
-Max penalty in column C9. Choice of edge (18, 9)
-Row penalties: {18: 1, 19: 1}
-Column penalties: {8: 10, 9: 10}
-Max penalty in column C9. Choice of edge (19, 9)
-Row penalties: {18: 190, 19: 200}
-Column penalties: {9: 10}
-Max penalty in row P20. Choice of edge (20, 10)
-Row penalties: {18: 190}
-Column penalties: {9: 190}
-Max penalty in row P19. Choice of edge (19, 10)
---- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        C8        C9        C10       Prov
-P1    10       0        0        0        0        0        0        0        0        0        10       
-P2    20       0        0        0        0        0        0        0        0        0        20       
-P3    30       0        0        0        0        0        0        0        0        0        30       
-P4    40       0        0        0        0        0        0        0        0        0        40       
-P5    0        50       0        0        0        0        0        0        0        0        50       
-P6    20       40       0        0        0        0        0        0        0        0        60       
-P7    0        50       20       0        0        0        0        0        0        0        70       
-P8    0        0        80       0        0        0        0        0        0        0        80       
-P9    0        0        60       30       0        0        0        0        0        0        90       
-P10   0        0        0        100      0        0        0        0        0        0        100      
-P11   0        0        0        50       60       0        0        0        0        0        110      
-P12   0        0        0        0        120      0        0        0        0        0        120      
-P13   0        0        0        0        20       110      0        0        0        0        130      
-P14   0        0        0        0        0        110      30       0        0        0        140      
-P15   0        0        0        0        0        0        150      0        0        0        150      
-P16   0        0        0        0        0        0        60       100      0        0        160      
-P17   0        0        0        0        0        0        0        160      10       0        170      
-P18   0        0        0        0        0        0        0        0        180      0        180      
-P19   0        0        0        0        0        0        0        0        90       100      190      
-P20   0        0        0        0        0        0        0        0        0        200      200      
+--- Execution trace : problem 11 | algo BH ---
+--- Group 3 - Team 7 ---
+
+--- COST MATRIX ---
+      C1       C2       C3       C4       C5       C6       C7       C8       C9       C10      Prov
+P1    1        2        3        4        5        6        7        8        9        10       10
+P2    11       12       13       14       15       16       17       18       19       20       20
+P3    21       22       23       24       25       26       27       28       29       30       30
+P4    31       32       33       34       35       36       37       38       39       40       40
+P5    41       41       43       44       45       46       47       48       49       50       50
+P6    51       52       53       54       55       56       57       58       59       60       60
+P7    61       62       63       64       65       66       67       68       69       70       70
+P8    71       72       73       74       75       76       77       78       79       80       80
+P9    81       82       83       84       85       86       87       88       89       90       90
+P10   91       92       93       94       95       96       97       98       99       100      100
+P11   101      102      103      104      105      106      107      108      109      110      110
+P12   111      112      113      114      115      116      117      118      119      120      120
+P13   121      122      123      124      125      126      127      128      129      130      130
+P14   131      132      133      134      135      136      137      138      139      140      140
+P15   141      142      143      144      145      146      147      148      149      150      150
+P16   151      152      153      154      155      156      157      158      159      160      160
+P17   161      162      163      164      165      166      167      168      169      170      170
+P18   171      172      173      174      175      176      177      178      179      180      180
+P19   181      182      183      184      185      186      187      188      189      190      190
+P20   191      192      193      194      195      196      197      198      199      200      200
 Ord   120      140      160      180      200      220      240      260      280      300      
 
+Initial proposal: Balas-Hammer
+
+--- BH STEP 1 ---
+  Row penalties:    P1=1, P2=1, P3=1, P4=1, P5=0, P6=1, P7=1, P8=1, P9=1, P10=1, P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C1=10, C2=10, C3=10, C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C1 (=10) -> fill edge P1-C1
+  Quantity assigned: 10
+
+--- BH STEP 2 ---
+  Row penalties:    P2=1, P3=1, P4=1, P5=0, P6=1, P7=1, P8=1, P9=1, P10=1, P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C1=10, C2=10, C3=10, C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C1 (=10) -> fill edge P2-C1
+  Quantity assigned: 20
+
+--- BH STEP 3 ---
+  Row penalties:    P3=1, P4=1, P5=0, P6=1, P7=1, P8=1, P9=1, P10=1, P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C1=10, C2=10, C3=10, C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C1 (=10) -> fill edge P3-C1
+  Quantity assigned: 30
+
+--- BH STEP 4 ---
+  Row penalties:    P4=1, P5=0, P6=1, P7=1, P8=1, P9=1, P10=1, P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C1=10, C2=9, C3=10, C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C1 (=10) -> fill edge P4-C1
+  Quantity assigned: 40
+
+--- BH STEP 5 ---
+  Row penalties:    P5=0, P6=1, P7=1, P8=1, P9=1, P10=1, P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C1=10, C2=11, C3=10, C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C2 (=11) -> fill edge P5-C2
+  Quantity assigned: 50
+
+--- BH STEP 6 ---
+  Row penalties:    P6=1, P7=1, P8=1, P9=1, P10=1, P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C1=10, C2=10, C3=10, C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C1 (=10) -> fill edge P6-C1
+  Quantity assigned: 20
+
+--- BH STEP 7 ---
+  Row penalties:    P6=1, P7=1, P8=1, P9=1, P10=1, P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C2=10, C3=10, C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C2 (=10) -> fill edge P6-C2
+  Quantity assigned: 40
+
+--- BH STEP 8 ---
+  Row penalties:    P7=1, P8=1, P9=1, P10=1, P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C2=10, C3=10, C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C2 (=10) -> fill edge P7-C2
+  Quantity assigned: 50
+
+--- BH STEP 9 ---
+  Row penalties:    P7=1, P8=1, P9=1, P10=1, P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C3=10, C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C3 (=10) -> fill edge P7-C3
+  Quantity assigned: 20
+
+--- BH STEP 10 ---
+  Row penalties:    P8=1, P9=1, P10=1, P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C3=10, C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C3 (=10) -> fill edge P8-C3
+  Quantity assigned: 80
+
+--- BH STEP 11 ---
+  Row penalties:    P9=1, P10=1, P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C3=10, C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C3 (=10) -> fill edge P9-C3
+  Quantity assigned: 60
+
+--- BH STEP 12 ---
+  Row penalties:    P9=1, P10=1, P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C4 (=10) -> fill edge P9-C4
+  Quantity assigned: 30
+
+--- BH STEP 13 ---
+  Row penalties:    P10=1, P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C4 (=10) -> fill edge P10-C4
+  Quantity assigned: 100
+
+--- BH STEP 14 ---
+  Row penalties:    P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C4=10, C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C4 (=10) -> fill edge P11-C4
+  Quantity assigned: 50
+
+--- BH STEP 15 ---
+  Row penalties:    P11=1, P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C5 (=10) -> fill edge P11-C5
+  Quantity assigned: 60
+
+--- BH STEP 16 ---
+  Row penalties:    P12=1, P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C5 (=10) -> fill edge P12-C5
+  Quantity assigned: 120
+
+--- BH STEP 17 ---
+  Row penalties:    P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C5=10, C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C5 (=10) -> fill edge P13-C5
+  Quantity assigned: 20
+
+--- BH STEP 18 ---
+  Row penalties:    P13=1, P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C6 (=10) -> fill edge P13-C6
+  Quantity assigned: 110
+
+--- BH STEP 19 ---
+  Row penalties:    P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C6=10, C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C6 (=10) -> fill edge P14-C6
+  Quantity assigned: 110
+
+--- BH STEP 20 ---
+  Row penalties:    P14=1, P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C7 (=10) -> fill edge P14-C7
+  Quantity assigned: 30
+
+--- BH STEP 21 ---
+  Row penalties:    P15=1, P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C7 (=10) -> fill edge P15-C7
+  Quantity assigned: 150
+
+--- BH STEP 22 ---
+  Row penalties:    P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C7=10, C8=10, C9=10, C10=10
+  Max penalty in column C7 (=10) -> fill edge P16-C7
+  Quantity assigned: 60
+
+--- BH STEP 23 ---
+  Row penalties:    P16=1, P17=1, P18=1, P19=1, P20=1
+  Column penalties: C8=10, C9=10, C10=10
+  Max penalty in column C8 (=10) -> fill edge P16-C8
+  Quantity assigned: 100
+
+--- BH STEP 24 ---
+  Row penalties:    P17=1, P18=1, P19=1, P20=1
+  Column penalties: C8=10, C9=10, C10=10
+  Max penalty in column C8 (=10) -> fill edge P17-C8
+  Quantity assigned: 160
+
+--- BH STEP 25 ---
+  Row penalties:    P17=1, P18=1, P19=1, P20=1
+  Column penalties: C9=10, C10=10
+  Max penalty in column C9 (=10) -> fill edge P17-C9
+  Quantity assigned: 10
+
+--- BH STEP 26 ---
+  Row penalties:    P18=1, P19=1, P20=1
+  Column penalties: C9=10, C10=10
+  Max penalty in column C9 (=10) -> fill edge P18-C9
+  Quantity assigned: 180
+
+--- BH STEP 27 ---
+  Row penalties:    P19=1, P20=1
+  Column penalties: C9=10, C10=10
+  Max penalty in column C9 (=10) -> fill edge P19-C9
+  Quantity assigned: 90
+
+--- BH STEP 28 ---
+  Row penalties:    P19=190, P20=200
+  Column penalties: C10=10
+  Max penalty in row P20 (=200) -> fill edge P20-C10
+  Quantity assigned: 200
+
+--- BH STEP 29 ---
+  Row penalties:    P19=190
+  Column penalties: C10=190
+  Max penalty in row P19 (=190) -> fill edge P19-C10
+  Quantity assigned: 100
 
 
 --- STEPPING-STONE ITERATION 1 ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        C8        C9        C10       Prov
-P1    10       0        0        0        0        0        0        0        0        0        10       
-P2    20       0        0        0        0        0        0        0        0        0        20       
-P3    30       0        0        0        0        0        0        0        0        0        30       
-P4    40       0        0        0        0        0        0        0        0        0        40       
-P5    0        50       0        0        0        0        0        0        0        0        50       
-P6    20       40       0        0        0        0        0        0        0        0        60       
-P7    0        50       20       0        0        0        0        0        0        0        70       
-P8    0        0        80       0        0        0        0        0        0        0        80       
-P9    0        0        60       30       0        0        0        0        0        0        90       
-P10   0        0        0        100      0        0        0        0        0        0        100      
-P11   0        0        0        50       60       0        0        0        0        0        110      
-P12   0        0        0        0        120      0        0        0        0        0        120      
-P13   0        0        0        0        20       110      0        0        0        0        130      
-P14   0        0        0        0        0        110      30       0        0        0        140      
-P15   0        0        0        0        0        0        150      0        0        0        150      
-P16   0        0        0        0        0        0        60       100      0        0        160      
-P17   0        0        0        0        0        0        0        160      10       0        170      
-P18   0        0        0        0        0        0        0        0        180      0        180      
-P19   0        0        0        0        0        0        0        0        90       100      190      
-P20   0        0        0        0        0        0        0        0        0        200      200      
+      C1       C2       C3       C4       C5       C6       C7       C8       C9       C10      Prov
+P1    10       0        0        0        0        0        0        0        0        0        10
+P2    20       0        0        0        0        0        0        0        0        0        20
+P3    30       0        0        0        0        0        0        0        0        0        30
+P4    40       0        0        0        0        0        0        0        0        0        40
+P5    0        50       0        0        0        0        0        0        0        0        50
+P6    20       40       0        0        0        0        0        0        0        0        60
+P7    0        50       20       0        0        0        0        0        0        0        70
+P8    0        0        80       0        0        0        0        0        0        0        80
+P9    0        0        60       30       0        0        0        0        0        0        90
+P10   0        0        0        100      0        0        0        0        0        0        100
+P11   0        0        0        50       60       0        0        0        0        0        110
+P12   0        0        0        0        120      0        0        0        0        0        120
+P13   0        0        0        0        20       110      0        0        0        0        130
+P14   0        0        0        0        0        110      30       0        0        0        140
+P15   0        0        0        0        0        0        150      0        0        0        150
+P16   0        0        0        0        0        0        60       100      0        0        160
+P17   0        0        0        0        0        0        0        160      10       0        170
+P18   0        0        0        0        0        0        0        0        180      0        180
+P19   0        0        0        0        0        0        0        0        90       100      190
+P20   0        0        0        0        0        0        0        0        0        200      200
 Ord   120      140      160      180      200      220      240      260      280      300      
 
+Total transport cost = 279150
 
-Current Total Cost: 279150
 --- POTENTIALS ---
-Potential P1 : 0
-Potential P2 : 10
-Potential P3 : 20
-Potential P4 : 30
-Potential P5 : 39
-Potential P6 : 50
-Potential P7 : 60
-Potential P8 : 70
-Potential P9 : 80
-Potential P10 : 90
-Potential P11 : 100
-Potential P12 : 110
-Potential P13 : 120
-Potential P14 : 130
-Potential P15 : 140
-Potential P16 : 150
-Potential P17 : 160
-Potential P18 : 170
-Potential P19 : 180
-Potential P20 : 190
-Potential C1 : 1
-Potential C2 : 2
-Potential C3 : 3
-Potential C4 : 4
-Potential C5 : 5
-Potential C6 : 6
-Potential C7 : 7
-Potential C8 : 8
-Potential C9 : 9
-Potential C10 : 10
-
+  u(P1) = 0
+  u(P2) = 10
+  u(P3) = 20
+  u(P4) = 30
+  u(P5) = 39
+  u(P6) = 50
+  u(P7) = 60
+  u(P8) = 70
+  u(P9) = 80
+  u(P10) = 90
+  u(P11) = 100
+  u(P12) = 110
+  u(P13) = 120
+  u(P14) = 130
+  u(P15) = 140
+  u(P16) = 150
+  u(P17) = 160
+  u(P18) = 170
+  u(P19) = 180
+  u(P20) = 190
+  v(C1) = 1
+  v(C2) = 2
+  v(C3) = 3
+  v(C4) = 4
+  v(C5) = 5
+  v(C6) = 6
+  v(C7) = 7
+  v(C8) = 8
+  v(C9) = 9
+  v(C10) = 10
 
 --- POTENTIAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        C8        C9        C10       
+      C1       C2       C3       C4       C5       C6       C7       C8       C9       C10      
 P1    1        2        3        4        5        6        7        8        9        10       
 P2    11       12       13       14       15       16       17       18       19       20       
 P3    21       22       23       24       25       26       27       28       29       30       
@@ -195,9 +284,8 @@ P18   171      172      173      174      175      176      177      178      17
 P19   181      182      183      184      185      186      187      188      189      190      
 P20   191      192      193      194      195      196      197      198      199      200      
 
-
 --- MARGINAL COSTS ---
-      C1        C2        C3        C4        C5        C6        C7        C8        C9        C10       
+      C1       C2       C3       C4       C5       C6       C7       C8       C9       C10      
 P1    -        0        0        0        0        0        0        0        0        0        
 P2    -        0        0        0        0        0        0        0        0        0        
 P3    -        0        0        0        0        0        0        0        0        0        
@@ -219,32 +307,31 @@ P18   0        0        0        0        0        0        0        0        - 
 P19   0        0        0        0        0        0        0        0        -        -        
 P20   0        0        0        0        0        0        0        0        0        -        
 
+All marginal costs are >= 0 : OPTIMAL SOLUTION REACHED
 
-
---- OPTIMAL SOLUTION REACHED ---
+--- FINAL OPTIMAL PROPOSAL ---
 --- TRANSPORTATION PROPOSAL ---
-      C1        C2        C3        C4        C5        C6        C7        C8        C9        C10       Prov
-P1    10       0        0        0        0        0        0        0        0        0        10       
-P2    20       0        0        0        0        0        0        0        0        0        20       
-P3    30       0        0        0        0        0        0        0        0        0        30       
-P4    40       0        0        0        0        0        0        0        0        0        40       
-P5    0        50       0        0        0        0        0        0        0        0        50       
-P6    20       40       0        0        0        0        0        0        0        0        60       
-P7    0        50       20       0        0        0        0        0        0        0        70       
-P8    0        0        80       0        0        0        0        0        0        0        80       
-P9    0        0        60       30       0        0        0        0        0        0        90       
-P10   0        0        0        100      0        0        0        0        0        0        100      
-P11   0        0        0        50       60       0        0        0        0        0        110      
-P12   0        0        0        0        120      0        0        0        0        0        120      
-P13   0        0        0        0        20       110      0        0        0        0        130      
-P14   0        0        0        0        0        110      30       0        0        0        140      
-P15   0        0        0        0        0        0        150      0        0        0        150      
-P16   0        0        0        0        0        0        60       100      0        0        160      
-P17   0        0        0        0        0        0        0        160      10       0        170      
-P18   0        0        0        0        0        0        0        0        180      0        180      
-P19   0        0        0        0        0        0        0        0        90       100      190      
-P20   0        0        0        0        0        0        0        0        0        200      200      
+      C1       C2       C3       C4       C5       C6       C7       C8       C9       C10      Prov
+P1    10       0        0        0        0        0        0        0        0        0        10
+P2    20       0        0        0        0        0        0        0        0        0        20
+P3    30       0        0        0        0        0        0        0        0        0        30
+P4    40       0        0        0        0        0        0        0        0        0        40
+P5    0        50       0        0        0        0        0        0        0        0        50
+P6    20       40       0        0        0        0        0        0        0        0        60
+P7    0        50       20       0        0        0        0        0        0        0        70
+P8    0        0        80       0        0        0        0        0        0        0        80
+P9    0        0        60       30       0        0        0        0        0        0        90
+P10   0        0        0        100      0        0        0        0        0        0        100
+P11   0        0        0        50       60       0        0        0        0        0        110
+P12   0        0        0        0        120      0        0        0        0        0        120
+P13   0        0        0        0        20       110      0        0        0        0        130
+P14   0        0        0        0        0        110      30       0        0        0        140
+P15   0        0        0        0        0        0        150      0        0        0        150
+P16   0        0        0        0        0        0        60       100      0        0        160
+P17   0        0        0        0        0        0        0        160      10       0        170
+P18   0        0        0        0        0        0        0        0        180      0        180
+P19   0        0        0        0        0        0        0        0        90       100      190
+P20   0        0        0        0        0        0        0        0        0        200      200
 Ord   120      140      160      180      200      220      240      260      280      300      
 
-
-Minimal Transportation Cost: 279150
+Minimal transportation cost = 279150
