@@ -23,7 +23,7 @@ def measure_cpu_time(func, *args):
 
 
 def run_complexity_study():
-    n_values = [10, 40, 100, 400, 1000, 4000, 10000]
+    n_values = [10, 40, 70, 100]
     metrics = ['theta_NW', 'theta_BH', 't_NW', 't_BH']
     results = {n: {k: [] for k in metrics} for n in n_values}
 
@@ -33,7 +33,7 @@ def run_complexity_study():
 
     for n in n_values:
         original_print(f"Running tests for n = {n}...")
-        for trial in range(100):
+        for trial in range(20):
             costs, provisions, orders = generate_random_problem(n)
 
             results[n]['theta_NW'].append(
